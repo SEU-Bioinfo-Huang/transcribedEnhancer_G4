@@ -1,0 +1,10 @@
+script.file <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1])
+code.dir <- dirname(normalizePath(script.file, mustWork = TRUE))
+source(file.path(dirname(code.dir), "dataprocess", "paths.R"))
+step <- commandArgs(TRUE)
+step <- if (length(step)) step[1] else "all"
+if (!step %in% c("all", "targets", "cell", "tcga")) stop("Use all, targets, cell or tcga.")
+source(file.path(code.dir, "target_config.R"))
+if (step %in% c("all", "targets")) source(file.path(code.dir, "extract_targets.R"))
+if (step %in% c("all", "cell")) source(file.path(code.dir, "compare_cell_expression.R"))
+if (step %in% c("all", "tcga")) source(file.path(code.dir, "compare_TCGA.R"))

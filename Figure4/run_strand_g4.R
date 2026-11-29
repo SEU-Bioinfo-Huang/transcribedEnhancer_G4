@@ -1,0 +1,8 @@
+script.file <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1])
+code.dir <- dirname(normalizePath(script.file, mustWork = TRUE))
+source(file.path(dirname(code.dir), "dataprocess", "paths.R"))
+source(file.path(code.dir, "extract_strand_G4.R"))
+source(file.path(code.dir, "extract_enhancer_hierarchy.R"))
+source(file.path(code.dir, "plot_enhancer_hierarchy.R"))
+source(file.path(code.dir, "plot_joint_strand_hierarchy.R"))
+source(file.path(code.dir, "plot_enhancer_donuts.R"))

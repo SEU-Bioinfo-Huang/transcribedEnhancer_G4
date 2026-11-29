@@ -1,0 +1,33 @@
+software	version	step
+STAR	2.7.11b	csRNA-seq alignment
+PINTS	1.1.10	csRNA-seq initiation calling
+BWA	0.7.17-r1188	ssG4-seq alignment
+SAMtools	1.13	ssG4/spKAS BAM processing
+Picard	2.18.29-SNAPSHOT	ssG4/spKAS duplicate removal
+MACS2	2.2.9.1	ssG4-seq peak calling
+ChromHMM	Not recorded	Reused 13-state segmentation
+STAR	2.7.11a	Bulk RNA-seq alignment
+RSEM	1.3.1 (reported in source publication)	Reused bulk RNA-seq TPM
+MEME	5.5.4	Parent-initiation-region de novo motifs
+HOMER	5.1	TSS known motif analysis
+FIMO	5.5.4	JASPAR motif occurrence
+JASPAR	2022 CORE vertebrates nonredundant	841 motif models
+Trim Galore	0.6.10	spKAS trimming
+Cutadapt	2.6	spKAS trimming
+Bowtie2	2.5.2	spKAS alignment
+R	4.5.1	Target-expression analysis
+ggplot2	3.5.2	Target-expression plots
+GenomicRanges	1.60.0	Interval comparisons
+ChIPseeker	1.44.0	Promoter annotation
+GenomicFeatures	1.60.0	Transcript annotation
+TxDb.Hsapiens.UCSC.hg38.knownGene	3.21.0	TSS annotation
+org.Hs.eg.db	3.17.0	Gene ID mapping in target analysis
+Python	3.11.4	Figure 4E signal extraction and plotting
+NumPy	1.24.3	Figure 4E signal extraction and plotting
+pandas	1.5.3	Figure 4E signal extraction and plotting
+pyBigWig	0.3.22	Figure 4E signal extraction and plotting
+matplotlib	3.7.1	Figure 4E signal extraction and plotting
+deepTools	Not recorded	Author-generated enhancer/TSS matrices and profiles
+Bowtie2	2.5.2	GRO alignment
+SAMtools	1.13	GRO BAM filtering and sorting
+Picard	2.18.29-SNAPSHOT	GRO duplicate removal

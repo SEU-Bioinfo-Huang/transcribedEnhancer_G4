@@ -1,0 +1,35 @@
+cell	assay	channel	replicate	path	multiplier	unit	color	enabled	notes
+HEPG2	csRNA-seq	plus	1	dataprocess/10csRNA/5tracks/HepG2_csRNAseq_rep1_GSM5972732/HepG2_csRNAseq_rep1_GSM5972732.5p.plus.rpm10m.bw	1	RPM10m	#CD5C5C	1	5-prime starts; replicate mean; restore negative-track sign
+HEPG2	csRNA-seq	minus	1	dataprocess/10csRNA/5tracks/HepG2_csRNAseq_rep1_GSM5972732/HepG2_csRNAseq_rep1_GSM5972732.5p.minus.rpm10m.bw	-1	RPM10m	#466190	1	5-prime starts; replicate mean; restore negative-track sign
+HEPG2	csRNA-seq	plus	2	dataprocess/10csRNA/5tracks/HepG2_csRNAseq_rep2_GSM5972734/HepG2_csRNAseq_rep2_GSM5972734.5p.plus.rpm10m.bw	1	RPM10m	#CD5C5C	1	5-prime starts; replicate mean; restore negative-track sign
+HEPG2	csRNA-seq	minus	2	dataprocess/10csRNA/5tracks/HepG2_csRNAseq_rep2_GSM5972734/HepG2_csRNAseq_rep2_GSM5972734.5p.minus.rpm10m.bw	-1	RPM10m	#466190	1	5-prime starts; replicate mean; restore negative-track sign
+HEPG2	ssG4	plus	1	dataprocess/9ssG4/4strand/revise4/HepG2_ssG4seq_rep1_HRR2361224.R1plus.fragment.RPM.bigwig	1	fragment RPM	#1B2E69	1	Unsmoothed R1-strand fragment coverage; replicate mean
+HEPG2	ssG4	minus	1	dataprocess/9ssG4/4strand/revise4/HepG2_ssG4seq_rep1_HRR2361224.R1minus.fragment.RPM.bigwig	1	fragment RPM	#347F86	1	Unsmoothed R1-strand fragment coverage; replicate mean
+HEPG2	ssG4	plus	2	dataprocess/9ssG4/4strand/revise4/HepG2_ssG4seq_rep2_HRR2361225.R1plus.fragment.RPM.bigwig	1	fragment RPM	#1B2E69	1	Unsmoothed R1-strand fragment coverage; replicate mean
+HEPG2	ssG4	minus	2	dataprocess/9ssG4/4strand/revise4/HepG2_ssG4seq_rep2_HRR2361225.R1minus.fragment.RPM.bigwig	1	fragment RPM	#347F86	1	Unsmoothed R1-strand fragment coverage; replicate mean
+HEPG2	GRO-seq	plus	1	dataprocess/6GROseq/3bamprocess/HEPG2.GROseq.GSM2428726.SRR5109940.CPM.smooth.plus.bw	0.5125673407761495	CPM	#CD5C5C	1	Strand CPM multiplied by strand fraction to obtain common-library CPM
+HEPG2	GRO-seq	minus	1	dataprocess/6GROseq/3bamprocess/HEPG2.GROseq.GSM2428726.SRR5109940.CPM.smooth.minus.bw	0.48743265922385043	CPM	#466190	1	Strand CPM multiplied by strand fraction to obtain common-library CPM
+HEPG2	ATAC	unstranded	1	dataprocess/2ATACseq/3bamprocess/HEPG2_ATAC_ENCLB050LMI_GSM5214559.CPM.smooth.bw	1	CPM	#67C1B0	1	CPM-normalized coverage
+HEPG2	H3K27ac	unstranded	1	dataprocess/4Histone/3bamprocess/single/HepG2.H3K27ac.ChIPseq.SRR227575_SRR227576.CPM.smooth.bw	1	CPM	#C15099	1	CPM-normalized coverage
+HEPG2	H3K4me1	unstranded	1	dataprocess/4Histone/3bamprocess/paired/HepG2.H3K4me1.ChIPseq.newly.SRR16081323.CPM.smooth.bw	1	CPM	#5C2466	1	CPM-normalized coverage
+HEPG2	H3K4me3	unstranded	1	dataprocess/4Histone/3bamprocess/single/HepG2.H3K4me3.ChIPseq.SRR5338969.CPM.smooth.bw	1	CPM	#BA55D3	1	CPM-normalized coverage
+HEPG2	EP300	unstranded	1	dataprocess/4Histone/3bamprocess/single/HepG2.EP300.ChIPseq.SRR14103938.CPM.smooth.bw	1	CPM	#70161b	1	CPM-normalized coverage
+HEPG2	RNAPolII	unstranded	1	dataprocess/4Histone/3bamprocess/PolII/HEPG2.RNAPolII.GSM822284CPM.smooth.bw	1	CPM	#634340	1	CPM-normalized coverage
+K562	csRNA-seq	plus	1	dataprocess/10csRNA/5tracks/K562_csRNAseq_rep1_GSM4012721/K562_csRNAseq_rep1_GSM4012721.5p.plus.rpm10m.bw	1	RPM10m	#CD5C5C	1	5-prime starts; replicate mean; restore negative-track sign
+K562	csRNA-seq	minus	1	dataprocess/10csRNA/5tracks/K562_csRNAseq_rep1_GSM4012721/K562_csRNAseq_rep1_GSM4012721.5p.minus.rpm10m.bw	-1	RPM10m	#466190	1	5-prime starts; replicate mean; restore negative-track sign
+K562	csRNA-seq	plus	2	dataprocess/10csRNA/5tracks/K562_csRNAseq_rep2_GSM4012722/K562_csRNAseq_rep2_GSM4012722.5p.plus.rpm10m.bw	1	RPM10m	#CD5C5C	1	5-prime starts; replicate mean; restore negative-track sign
+K562	csRNA-seq	minus	2	dataprocess/10csRNA/5tracks/K562_csRNAseq_rep2_GSM4012722/K562_csRNAseq_rep2_GSM4012722.5p.minus.rpm10m.bw	-1	RPM10m	#466190	1	5-prime starts; replicate mean; restore negative-track sign
+K562	ssG4	plus	1	dataprocess/9ssG4/4strand/revise4/K562_ssG4seq_rep1_HRR2361227.R1plus.fragment.RPM.bigwig	1	fragment RPM	#1B2E69	1	Unsmoothed R1-strand fragment coverage; replicate mean
+K562	ssG4	minus	1	dataprocess/9ssG4/4strand/revise4/K562_ssG4seq_rep1_HRR2361227.R1minus.fragment.RPM.bigwig	1	fragment RPM	#347F86	1	Unsmoothed R1-strand fragment coverage; replicate mean
+K562	ssG4	plus	2	dataprocess/9ssG4/4strand/revise4/K562_ssG4seq_rep2_HRR2361228.R1plus.fragment.RPM.bigwig	1	fragment RPM	#1B2E69	1	Unsmoothed R1-strand fragment coverage; replicate mean
+K562	ssG4	minus	2	dataprocess/9ssG4/4strand/revise4/K562_ssG4seq_rep2_HRR2361228.R1minus.fragment.RPM.bigwig	1	fragment RPM	#347F86	1	Unsmoothed R1-strand fragment coverage; replicate mean
+K562	ssG4	plus	3	dataprocess/9ssG4/4strand/revise4/K562_ssG4seq_rep3_HRR2361229.R1plus.fragment.RPM.bigwig	1	fragment RPM	#1B2E69	1	Unsmoothed R1-strand fragment coverage; replicate mean
+K562	ssG4	minus	3	dataprocess/9ssG4/4strand/revise4/K562_ssG4seq_rep3_HRR2361229.R1minus.fragment.RPM.bigwig	1	fragment RPM	#347F86	1	Unsmoothed R1-strand fragment coverage; replicate mean
+K562	GRO-seq	plus	1	dataprocess/6GROseq/3bamprocess/K562.GROseq.GSM1480325.SRR1552484.CPM.smooth.plus.bw	0.513280660205718	CPM	#CD5C5C	1	Strand CPM multiplied by strand fraction to obtain common-library CPM
+K562	GRO-seq	minus	1	dataprocess/6GROseq/3bamprocess/K562.GROseq.GSM1480325.SRR1552484.CPM.smooth.minus.bw	0.48671933979428195	CPM	#466190	1	Strand CPM multiplied by strand fraction to obtain common-library CPM
+K562	ATAC	unstranded	1	dataprocess/2ATACseq/3bamprocess/K562_ATAC_ENCLB674HYQ_GSM5214756.CPM.smooth.bw	1	CPM	#67C1B0	1	CPM-normalized coverage
+K562	H3K27ac	unstranded	1	dataprocess/4Histone/3bamprocess/single/K562.H3K27ac.ChIPseq.SRR227385_SRR227386.CPM.smooth.bw	1	CPM	#C15099	1	CPM-normalized coverage
+K562	H3K4me1	unstranded	1	dataprocess/4Histone/3bamprocess/single/K562.H3K4me1.ChIPseq.SRR227464_SRR227465.CPM.smooth.bw	1	CPM	#5C2466	1	CPM-normalized coverage
+K562	H3K4me3	unstranded	1	dataprocess/4Histone/3bamprocess/single/K562.H3K4me3.ChIPseq.SRR5339104.CPM.smooth.bw	1	CPM	#BA55D3	1	CPM-normalized coverage
+K562	EP300	unstranded	1	dataprocess/4Histone/3bamprocess/single/K562.EP300.ChIPseq.SRR502192_SRR502193.CPM.smooth.bw	1	CPM	#70161b	1	CPM-normalized coverage
+K562	RNAPolII	unstranded	1	dataprocess/4Histone/3bamprocess/PolII/K562.RNAPolII.GSM822275CPM.smooth.bw	1	CPM	#634340	1	CPM-normalized coverage
