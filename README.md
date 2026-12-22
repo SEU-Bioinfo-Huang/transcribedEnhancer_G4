@@ -1,6 +1,6 @@
 # G4 organization and enhancer transcription
 
-Code for the study *G-quadruplex marks enhancer transcriptional and regulatory activity*.
+Code for [*G-Quadruplex Marks Enhancer Transcriptional Activity*](https://doi.org/10.3390/biom16121857), *Biomolecules* 2026, 16(12), 1857 (DOI: `10.3390/biom16121857`).
 
 | Folder | Analysis |
 |---|---|
